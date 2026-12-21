@@ -4,57 +4,153 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kasun Lakshan Pathirana</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css">
-
 </head>
 <body>
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
     <header>
         <nav>
-            <a href="#home">Kasun.</a>
+            <a href="#home">Kasun<span>.</span></a>
             <a href="#about">About</a>
             <a href="#work">Highlights</a>
             <a href="#skills">Skills</a>
-            <a href="#contact">Contact</a>   
+            <a href="#experience">Journey</a>
+            <a href="#contact">Contact</a>
         </nav>
     </header>
+
     <main>
         <section id="home">
-            <p>BSc (CS) Undergraduate</p>
-            <h1>Kasun Lakshan</h1>
-            <p>Turning ideas into clean code and structured systems.</p>
-            <a href="https://github.com/KasunLakshan2003" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <p class="hero-badge"><span></span>BSc (Computer Science) Undergraduate · University of Jaffna</p>
+            <h1>Kasun Lakshan <br><span>Pathirana</span></h1>
+            <div class="hero-avatar">
+                <img src="profile.jpg" alt="Kasun Lakshan Pathirana" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="avatar-fallback" style="display: none;">
+                    <span class="avatar-initials">KP</span>
+                    <span class="avatar-hint">Add profile.jpg</span>
+                </div>
+            </div>
+            <p>Building strong foundations in programming, problem-solving, and software engineering—backed by real-world experience in banking, auditing, applied psychology, and IEEE student membership.</p>
+            <div class="hero-actions">
+                <a href="#work" class="btn-primary">View My Highlights</a>
+                <a href="https://github.com/KasunLakshan2003" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                    GitHub Profile <span aria-hidden="true">↗</span>
+                </a>
+            </div>
         </section>
 
-        <section id="about">
-            <h2>About Me</h2>
-            <p>I am a BSc Computer Science undergraduate at the University of Jaffna with experience in banking, auditing, and applied psychology.</p>
+        <section id="about" class="about-section">
+            <div class="about-header">
+                <p class="about-kicker">WHO I AM</p>
+                <h2>About <span>Me</span></h2>
+            </div>
+
+            <div class="about-grid">
+                <article class="about-card about-bio">
+                    <h3>Bridging Technology, Analytics &amp; Human Insight</h3>
+
+                    <p>
+                        I'm an undergraduate student pursuing a Bachelor of Science in Computer Science at the
+                        <strong>University of Jaffna</strong> (2025 – 2029), driven by first-principles
+                        problem-solving, software development, and emerging technologies.
+                    </p>
+
+                    <p>
+                        Before entering university, I gained practical corporate exposure as a
+                        <strong>Trainee at People's Bank Sri Lanka</strong>—strengthening skills in customer
+                        service, product promotion, and financial operations—and as an
+                        <strong>Auditor at CFC Group</strong>, developing analytical rigor in auditing practices,
+                        marketing, and organizational analysis. Alongside my technical studies, I hold a
+                        <strong>Distinction Pass in Applied Psychology</strong>.
+                    </p>
+
+                    <div class="about-meta">
+                        <div>
+                            <span class="meta-label">LOCATION</span>
+                            <p class="meta-value">Jaffna / Kahawatta, Sri Lanka</p>
+                        </div>
+                        <div>
+                            <span class="meta-label">AFFILIATIONS</span>
+                            <p class="meta-value">IEEE Student Branch &amp; IEEE CIS SBC<br>UOJ</p>
+                        </div>
+                    </div>
+                </article>
+
+                <div class="about-stats">
+                    <div class="about-card stat-card">
+                        <div class="stat-value">CS</div>
+                        <p class="stat-label">BSc Undergraduate at University of Jaffna</p>
+                    </div>
+
+                    <div class="about-card stat-card">
+                        <div class="stat-value">13+</div>
+                        <p class="stat-label">Months of Banking &amp; Auditing Experience</p>
+                    </div>
+
+                    <div class="about-card stat-card">
+                        <div class="stat-value">IEEE</div>
+                        <p class="stat-label">Active Student Branch &amp; CIS Chapter Member</p>
+                    </div>
+
+                    <div class="about-card stat-card">
+                        <div class="stat-value">Distinction</div>
+                        <p class="stat-label">Applied Psychology Diploma / Program</p>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <section id="work">
             <h2>Highlights</h2>
             <article>
-                <h3>01. GitHub & Code</h3>
+                <h3>01. GitHub &amp; Code</h3>
                 <p>Building projects with Python, Java, SQL, and Web Technologies.</p>
             </article>
             <article>
                 <h3>02. IEEE</h3>
-                <p>Active member of the IEEE CIS Student Branch.</p>
+                <p>Active member of the IEEE Student Branch &amp; IEEE CIS SBC UOJ.</p>
             </article>
             <article>
                 <h3>03. Knowledge Blossoms</h3>
-                <p>Contributed as Treasurer for community book donation initiatives. </p>
+                <p>Served as Treasurer for community book donation initiatives.</p>
             </article>
         </section>
 
         <section id="skills">
             <h2>Skills</h2>
             <ul>
-                <li>Java & Python</li>
-                <li>HTML, CSS & JavaScript</li>
+                <li>Python</li>
+                <li>Java</li>
+                <li>HTML, CSS &amp; JavaScript</li>
                 <li>SQL (MySQL / MariaDB)</li>
-                <li>Git & GitHub</li>
                 <li>MIPS Assembly</li>
+                <li>Git &amp; GitHub</li>
             </ul>
+        </section>
+
+        <section id="experience">
+            <h2>Experience &amp; Education</h2>
+            <article>
+                <h3>Member — IEEE Student Branch &amp; IEEE CIS SBC UOJ</h3>
+                <p>University of Jaffna · Jan 2026 – Present</p>
+            </article>
+            <article>
+                <h3>Trainee (Internship) — People's Bank Sri Lanka</h3>
+                <p>Kahawatta · Jan 2025 – Jul 2025</p>
+            </article>
+            <article>
+                <h3>Auditor (Internship) — CFC Group</h3>
+                <p>Godakawela · Feb 2024 – Jul 2024</p>
+            </article>
+            <article>
+                <h3>BSc in Computer Science — University of Jaffna</h3>
+                <p>2025 – May 2029</p>
+            </article>
         </section>
 
         <section id="contact">
@@ -67,11 +163,12 @@
                 <li><a href="tel:+94774981147">Phone</a></li>
             </ul>
         </section>
+    </main>
 
-        </main>
-        
-        <footer>
-            <p>&copy; 2026 Kasun Lakshan Pathirana. All rights reserved.</p>
-        </footer>
+    <footer>
+        <p>&copy; 2026 Kasun Lakshan Pathirana. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
